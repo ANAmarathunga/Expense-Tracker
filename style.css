@@ -1,0 +1,201 @@
+/* Global Settings & Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background with a premium Dark Gradient */
+body {
+    background: linear-gradient(135deg, #1e1e2f, #11111d);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #4cd137;
+}
+
+/* Main Container Card */
+.container {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+h3 {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 10px;
+    margin: 40px 0 20px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+h4 {
+    margin: 0;
+    text-transform: uppercase;
+    font-size: 14px;
+    color: #a4b0be;
+}
+
+#balance {
+    font-size: 32px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* Income and Expense Display Box */
+.inc-exp-container {
+    background-color: rgba(0, 0, 0, 0.3);
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.inc-exp-container > div {
+    flex: 1;
+    text-align: center;
+}
+
+.inc-exp-container > div:first-child {
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.money {
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.money.plus {
+    color: #4cd137;
+}
+
+.money.minus {
+    color: #e84118;
+}
+
+/* History List Styling */
+.list {
+    list-style-type: none;
+    padding: 0;
+    margin-bottom: 40px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.list li {
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Border indicators for Income vs Expense */
+.list li.plus {
+    border-right: 5px solid #4cd137;
+}
+
+.list li.minus {
+    border-right: 5px solid #e84118;
+}
+
+/* Delete Button on List Hover */
+.delete-btn {
+    cursor: pointer;
+    background-color: #e84118;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    line-height: 18px;
+    padding: 2px 8px;
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translate(-100%, -50%);
+    opacity: 0;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    border-radius: 3px 0 0 3px;
+}
+
+.list li:hover {
+    transform: translateX(10px);
+}
+
+.list li:hover .delete-btn {
+    opacity: 1;
+    transform: translate(0, -50%);
+}
+
+/* Form inputs styling */
+label {
+    display: inline-block;
+    margin: 10px 0;
+    color: #a4b0be;
+    font-size: 14px;
+}
+
+input[type='text'],
+input[type='number'] {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    display: block;
+    font-size: 16px;
+    padding: 12px;
+    width: 100%;
+    color: #fff;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4cd137;
+}
+
+/* Primary Button Styling */
+.btn {
+    cursor: pointer;
+    background-color: #4cd137;
+    box-shadow: 0 4px 15px rgba(76, 209, 55, 0.3);
+    color: #fff;
+    border: 0;
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 25px 0 10px;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #44bd32;
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}

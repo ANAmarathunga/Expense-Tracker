@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <!-- Link External CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Expense Tracker</h2>
+
+    <div class="container">
+        <!-- Balance Display Section -->
+        <h4>Your Balance</h4>
+        <h1 id="balance">Rs. 0.00</h1>
+
+        <div class="inc-exp-container">
+            <div>
+                <h4>Income</h4>
+                <p id="money-plus" class="money plus">+Rs. 0.00</p>
+            </div>
+            <div>
+                <h4>Expense</h4>
+                <p id="money-minus" class="money minus">-Rs. 0.00</p>
+            </div>
+        </div>
+
+        <!-- History / Transaction List Section -->
+        <h3>History</h3>
+        <ul id="list" class="list">
+            <!-- Transactions will be added here dynamically via JS -->
+        </ul>
+
+        <!-- Add New Transaction Form Section -->
+        <h3>Add New Transaction</h3>
+        <form id="form">
+            <div class="form-control">
+                <label for="text">Description</label>
+                <input type="text" id="text" placeholder="Enter description (e.g., Salary, Food)..." />
+            </div>
+            <div class="form-control">
+                <label for="amount">Amount <br /> (negative = expense, positive = income)</label>
+                <input type="number" id="amount" placeholder="Enter amount..." />
+            </div>
+            <button class="btn">Add Transaction</button>
+        </form>
+    </div>
+
+    <!-- Link External JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
